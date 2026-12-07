@@ -1,0 +1,7 @@
+Hello, how are you?
+I am learning artificial intelligence.
+Machine learning helps computers learn from data.
+Deep learning uses neural networks.
+Natural language processing helps computers understand human language.
+Python is a programming language.
+Transformers are used in modern language models.

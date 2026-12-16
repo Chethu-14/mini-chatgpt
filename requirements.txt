@@ -1,4 +1,2 @@
-torch
-numpy
-pandas
-matplotlib
+streamlit==1.65.0
+torch==2.15.0

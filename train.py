@@ -26,7 +26,7 @@ val_data = data[split:]
 
 # Training settings
 batch_size = 64
-max_iters = 3000
+max_iters = 500
 eval_interval = 300
 learning_rate = 0.001
 
